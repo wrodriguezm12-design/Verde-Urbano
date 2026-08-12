@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio de ejemplo creado únicamente con HTML y CSS.">
+  <title>Verde Urbano | Plantas para tu hogar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <input class="sidebar-control" type="checkbox" id="sidebar-control" aria-hidden="true">
+
+  <aside class="sidebar" aria-label="Navegación lateral">
+    <div class="sidebar-encabezado">
+      <a class="logo" href="#inicio">
+        <span class="logo-icono">❉</span>
+        Verde Urbano
+      </a>
+      <label class="sidebar-cerrar" for="sidebar-control" aria-label="Cerrar barra lateral">&times;</label>
+    </div>
+
+    <p class="sidebar-etiqueta">Explorar</p>
+    <nav aria-label="Accesos rápidos">
+      <ul class="sidebar-menu">
+        <li><a href="#inicio"><span>01</span> Inicio</a></li>
+        <li><a href="#coleccion"><span>02</span> Colección</a></li>
+        <li><a href="#consejos"><span>03</span> Consejos de cuidado</a></li>
+        <li><a href="#contacto"><span>04</span> Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-destacado">
+      <span aria-hidden="true">🌿</span>
+      <h2>¿Necesitas ayuda?</h2>
+      <p>Cuéntanos sobre tu espacio y encontraremos tu planta ideal.</p>
+      <a href="#contacto">Hablar con nosotros →</a>
+    </div>
+
+    <p class="sidebar-pie">Plantas para espacios con vida.</p>
+  </aside>
+
+  <label class="sidebar-overlay" for="sidebar-control" aria-label="Cerrar barra lateral"></label>
+  <!-- Encabezado semántico de la página -->
+  <header class="encabezado">
+    <div class="contenedor barra-navegacion">
+      <div class="marca">
+        <label class="sidebar-abrir" for="sidebar-control" aria-label="Abrir barra lateral">
+          <span></span><span></span><span></span>
+          <b>Menú</b>
+        </label>
+        <a class="logo" href="#inicio" aria-label="Ir al inicio">
+          <span class="logo-icono">❉</span>
+          Verde Urbano
+        </a>
+      </div>
+
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#coleccion">Colección</a></li>
+          <li><a href="#consejos">Consejos</a></li>
+          <li><a class="enlace-destacado" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección principal o hero -->
+    <section class="hero" id="inicio">
+      <div class="contenedor hero-contenido">
+        <div class="hero-texto">
+          <p class="etiqueta">Naturaleza dentro de casa</p>
+          <h1>Pequeñas plantas,<br><span>grandes espacios.</span></h1>
+          <p class="descripcion">
+            Descubre especies fáciles de cuidar y transforma cualquier rincón
+            de tu hogar en un espacio más fresco, tranquilo y vivo.
+          </p>
+          <div class="hero-botones">
+            <a class="boton boton-principal" href="#coleccion">Ver colección</a>
+            <a class="boton boton-secundario" href="#consejos">Aprender a cuidar</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Ilustración decorativa de una planta">
+          <div class="circulo circulo-uno"></div>
+          <div class="circulo circulo-dos"></div>
+          <div class="planta">
+            <span class="hoja hoja-1"></span>
+            <span class="hoja hoja-2"></span>
+            <span class="hoja hoja-3"></span>
+            <span class="hoja hoja-4"></span>
+            <span class="tallo"></span>
+            <span class="maceta"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios organizados con Flexbox -->
+    <section class="beneficios" aria-label="Beneficios">
+      <div class="contenedor lista-beneficios">
+        <article class="beneficio">
+          <span class="beneficio-icono">☀</span>
+          <div>
+            <h2>Guía de luz</h2>
+            <p>Encuentra el lugar perfecto.</p>
+          </div>
+        </article>
+        <article class="beneficio">
+          <span class="beneficio-icono">♢</span>
+          <div>
+            <h2>Riego sencillo</h2>
+            <p>Consejos claros y prácticos.</p>
+          </div>
+        </article>
+        <article class="beneficio">
+          <span class="beneficio-icono">⌂</span>
+          <div>
+            <h2>Para interiores</h2>
+            <p>Opciones para cada espacio.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tarjetas de productos -->
+    <section class="seccion coleccion" id="coleccion">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <div>
+            <p class="etiqueta">Nuestras favoritas</p>
+            <h2>Una planta para cada rincón</h2>
+          </div>
+          <a href="#contacto">Consultar disponibilidad →</a>
+        </div>
+
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <div class="tarjeta-imagen fondo-menta">
+              <span class="mini-planta mini-1">🌿</span>
+              <span class="nivel">Fácil</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <p class="tipo">Interior · Luz indirecta</p>
+              <h3>Monstera deliciosa</h3>
+              <p>Hojas llamativas que aportan un estilo tropical.</p>
+              <div class="tarjeta-pie"><strong>Q 125.00</strong><a href="#contacto">Ver más</a></div>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen fondo-arena">
+              <span class="mini-planta mini-2">🌵</span>
+              <span class="nivel">Muy fácil</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <p class="tipo">Interior · Poca agua</p>
+              <h3>Sansevieria</h3>
+              <p>Resistente, elegante e ideal para principiantes.</p>
+              <div class="tarjeta-pie"><strong>Q 95.00</strong><a href="#contacto">Ver más</a></div>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta-imagen fondo-rosa">
+              <span class="mini-planta mini-3">☘</span>
+              <span class="nivel">Intermedio</span>
+            </div>
+            <div class="tarjeta-contenido">
+              <p class="tipo">Interior · Humedad media</p>
+              <h3>Calathea orbifolia</h3>
+              <p>Texturas suaves y hojas con patrones únicos.</p>
+              <div class="tarjeta-pie"><strong>Q 145.00</strong><a href="#contacto">Ver más</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contenido informativo -->
+    <section class="seccion consejos" id="consejos">
+      <div class="contenedor consejos-contenido">
+        <div class="consejos-visual">
+          <span>01</span>
+          <p>Observar antes<br>de regar.</p>
+        </div>
+        <article class="consejos-texto">
+          <p class="etiqueta">Cuidados esenciales</p>
+          <h2>Tu planta te dice lo que necesita</h2>
+          <p>
+            Antes de añadir agua, toca la tierra. Si los primeros centímetros
+            aún están húmedos, espera un poco más. Este hábito sencillo evita
+            uno de los problemas más comunes: el exceso de riego.
+          </p>
+          <ul>
+            <li>Revisa la tierra una vez por semana.</li>
+            <li>Usa macetas con orificios de drenaje.</li>
+            <li>Limpia suavemente el polvo de las hojas.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Formulario visual; sin JavaScript ni servidor -->
+    <section class="seccion contacto" id="contacto">
+      <div class="contenedor contacto-contenido">
+        <div>
+          <p class="etiqueta">Hablemos</p>
+          <h2>¿Cuál planta va contigo?</h2>
+          <p>Cuéntanos cómo es tu espacio y te ayudaremos a elegir.</p>
+        </div>
+        <form class="formulario" action="#" method="get">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Tu nombre">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" placeholder="correo@ejemplo.com">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu espacio..."></textarea>
+          <button class="boton boton-principal" type="submit">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <p><strong>❉ Verde Urbano</strong> · Proyecto demostrativo HTML y CSS</p>
+      <p>Hecho para aprender y experimentar.</p>
+    </div>
+  </footer>
+</body>
+</html>
